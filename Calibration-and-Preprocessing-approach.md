@@ -16,6 +16,19 @@ Dark current is noise caused by the thermal generation of electrons inside the d
 $\text{rawSignal} = \text{signal} - (\text{dark} \times \Delta t)$
 
 where $\Delta t$ : Time integration --> Time exposure for that particular observation
+Higher time exposure leads to a higher signal-to-noise ratio but also more dark current.
+
+#### 4. Linearity correction:
+Each pixel collects electrons when photons hit it. Ideally, the number of electrons collected should vary linearly with the number of photons, but as the pixel fills up, it starts responding less efficiently. It reaches near saturation; therefore, a damping factor is introduced. 
+So to account for the damping factor causing the nonlinear dependence, we fit an n-degree polynomial.
+
+$Q_{\text{measured}} = C_{0} + C_{1} Q_{\text{true}} + C_{2} Q_{\text{true}}^{2} + \cdots + C_{n} Q_{\text{true}}^{n}$
+
+
+
+
+
+
 
 
 

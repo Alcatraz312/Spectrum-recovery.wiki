@@ -31,7 +31,13 @@ Flat field is a map of the detector response to uniform illumination. Some pixel
 
 $S_{\text{corr}} = \frac{S_{\text{raw}}}{F_{\text{sens}}}$
 
+#### 6. Correlated double sampling (CDS): 
+In infrared detectors, the detector is read twice per exposure:
+* Start of the exposure: Contains detector reset noise and readout electronic noise
+* End of the exposure: Contains the actual signal (photons + noise)
 
+If we simply took the end frame, we'd keep a lot of noise.
+CDS = End_frame - Start_frame
 
 
 

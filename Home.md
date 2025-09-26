@@ -11,10 +11,8 @@ Evaluation:
 
 Evaluation is based on Gaussian log likelihood.
 
-$$
-GLL = -\frac{1}{2} \left( \log(2\pi) + \log(\sigma_{\text{user}}^{2}) 
-+ \frac{(y - \mu_{\text{user}})^{2}}{\sigma_{\text{user}}^{2}} \right)
-$$
+$GLL = -\tfrac{1}{2} \left( \log(2\pi) + \log(\sigma_{\text{user}}^{2}) + \tfrac{(y - \mu_{\text{user}})^{2}}{\sigma_{\text{user}}^{2}} \right)$
+
 
 
 

@@ -13,7 +13,7 @@ Dead pixels are the pixels in the imagery that do not respond to light, whereas 
 #### 3. Dark current subtraction:
 Dark current is noise caused by the thermal generation of electrons inside the detector even when no light is falling on it. Therefore, it adds a bias to the signal. 
 
-$\text{raw\_signal} = \text{signal} - (\text{dark} \times \Delta t)$
+$\text{raw\signal} = \text{signal} - (\text{dark} \times \Delta t)$
 
 
 

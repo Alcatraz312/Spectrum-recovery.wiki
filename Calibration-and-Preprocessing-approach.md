@@ -15,6 +15,8 @@ Dark current is noise caused by the thermal generation of electrons inside the d
 
 $\text{rawSignal} = \text{signal} - (\text{dark} \times \Delta t)$
 
+where $\Delta t$ : Time integration --> Time exposure for that particular observation
+
 
 
 

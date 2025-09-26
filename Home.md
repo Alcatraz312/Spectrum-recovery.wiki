@@ -13,6 +13,27 @@ Evaluation is based on Gaussian log likelihood.
 
 $GLL = -\tfrac{1}{2} \left( \log(2\pi) + \log(\sigma_{\text{user}}^{2}) + \tfrac{(y - \mu_{\text{user}})^{2}}{\sigma_{\text{user}}^{2}} \right)$
 
+Here: 
+* predicted spectra (μ_user)
+* corresponding uncertainties (σ_user)
+* ground truth pixel level spectrum (y)
+
+The GLL values from each pair will be summed across all wavelengths and across the entire test set to produce a final GLL value (L). The final GLL value will be transformed into a score using the following conversion function:
+
+$score = \tfrac{L - L_{\text{ref}}}{L_{\text{ideal}} - L_{\text{ref}}}$
+
+We define L_ideal as the case where the submission perfectly matches the ground truth values, with an uncertainty of 10 parts per million (ppm) for AIRS and 1 PPM for FSG1. This ideal case is defined based on Ariel's Stability Requirement. For L_ref is defined using the mean and variance of the training dataset as its prediction for all instances.
+
+The channels are weighted proportionally to the spectral channel width divided by the number of spectral points per instrument. Additionally, FGS1 weight has been doubled to emphasize its importance:
+
+* FGS1: 2 × (0.2/1) = 0.4
+
+* AIRS-Ch0: 1.95/282 ≈ 0.0069 per spectral point
+
+The metric uses normalized versions of these weights, with fsg_weight set to 57.846 and all other channel weights set to 1.
+
+The score will return a float in the interval [0, 1], with higher scores corresponding to better performing models. Any score below 0 will be treated as 0.
+
 
 
 

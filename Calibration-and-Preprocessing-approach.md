@@ -45,7 +45,7 @@ Binning on the temporal axis is done to reduce the number of time points as it s
 
 #### 8. Foreground Processing: 
 Foreground is the background signal due to the other sources of light. We estimate the wavelength dependent foreground signal pixels, we take the average and subtract it from the point spread function or the main signal in the central part of the image. 
-We just crop out the point spread function in the case of FGS sensor signals
+We just crop out the point spread function in the case of FGS sensor signals.
 
 
 

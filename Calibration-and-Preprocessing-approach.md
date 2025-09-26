@@ -24,6 +24,13 @@ So to account for the damping factor causing the nonlinear dependence, we fit an
 
 $Q_{\text{measured}} = C_{0} + C_{1} Q_{\text{true}} + C_{2} Q_{\text{true}}^{2} + \cdots + C_{n} Q_{\text{true}}^{n}$
 
+This causes bright parts of the spectrum to look less bright; this also biases everything downstream—especially transit depth calculations. 
+
+#### 5. Flat field correction: 
+Flat field is a map of the detector response to uniform illumination. Some pixels are slightly more sensitive than others for an identical incoming light. Flat field correction normalizes detector sensitivity so that every pixel responds equally to the same incoming flux.
+
+$S_{\text{corr}} = \frac{S_{\text{raw}}}{F_{\text{sens}}}$
+
 
 
 

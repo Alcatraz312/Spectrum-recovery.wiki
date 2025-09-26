@@ -37,8 +37,11 @@ In infrared detectors, the detector is read twice per exposure:
 * End of the exposure: Contains the actual signal (photons + noise)
 
 If we simply took the end frame, we'd keep a lot of noise.
+
 CDS = End_frame - Start_frame
 
+#### 7. Time Binning: 
+Binning on the temporal axis is done to reduce the number of time points as it saves memory and smooths the light curves. Later we will try to increase the number of bins near ingress and egress edges to capture a better profile there. 
 
 
 

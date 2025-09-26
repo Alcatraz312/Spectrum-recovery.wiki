@@ -10,10 +10,12 @@ The task of this competition is to extract the atmospheric spectra from each obs
 Evaluation: 
 
 Evaluation is based on Gaussian log likelihood.
+$$
 \[
 GLL = -\frac{1}{2} \left( \log(2\pi) + \log(\sigma_{\text{user}}^{2}) 
 + \frac{(y - \mu_{\text{user}})^{2}}{\sigma_{\text{user}}^{2}} \right)
 \]
+$$
 
 * predicted spectra (μ_user)
 

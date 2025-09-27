@@ -45,6 +45,13 @@ $\frac{\partial^{2} G(t - t')}{\partial t^{2}} = \left(\frac{(t - t')^{2} - \sig
 Convolving with the second derivative
 $(F * G'')(t) = \int_{-\infty}^{\infty} F(t') \frac{\partial^{2} G(t - t')}{\partial t^{2}} \ dt'$
 
+Here, 
+t --> time bin or index where we are evaluating the convolution result
+t' --> Dummy variable/index
+
+The following example plot shows the ingress/egress edge and center estimation using the convolution technique. 
+
+![WhatsApp Image 2025-09-04 at 17 08 46_453e5eb8](https://github.com/user-attachments/assets/dac283b2-a446-4173-b93f-9fb06c7ae728)
 
 
 

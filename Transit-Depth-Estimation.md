@@ -31,5 +31,21 @@ An example image is shown below to visualize 1-D convolution of a gaussian funct
 * Emphasizes the curvature change.
 * The extrema around the edges help refine the exact start and end of ingress/egress.
 
+We use a property of convolution, which says that the nth-order derivative of the convolution of a function F with kernel function K is the same as the convolution of F with the nth-order derivative of the kernel function K.
+
+* First Derivative:
+$\frac{\partial G(t - t')}{\partial t} = -\frac{t - t'}{\sigma^{2}} \, G(t - t')$
+
+Convolving with the first derivative
+$(F * G')(t) = \int_{-\infty}^{\infty} F(t') \, \frac{\partial G(t - t')}{\partial t} \ dt'$
+
+* Second Derivative: 
+$\frac{\partial^{2} G(t - t')}{\partial t^{2}} = \left(\frac{(t - t')^{2} - \sigma^{2}}{\sigma^{4}}\right) G(t - t')$
+
+Convolving with the second derivative
+$(F * G'')(t) = \int_{-\infty}^{\infty} F(t') \, \frac{\partial^{2} G(t - t')}{\partial t^{2}} \ dt'$
+
+
+
 
 

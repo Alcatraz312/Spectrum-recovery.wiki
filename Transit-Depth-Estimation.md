@@ -10,10 +10,10 @@ $G(x - x') = \frac{1}{\sqrt{2\pi}\,\sigma} \exp\left(-\frac{(x - x')^{2}}{2\sigm
 Convolution of an image F with impulse response of L is just a linear translation invariant operator L working on image F. 
 
 * For discrete vector space: 
-$(F * L)(x) = \sum_{x'=-\infty}^{\infty} F(x')\L(x - x')$
+$(F * L)(x) = \sum_{x'=-\infty}^{\infty} F(x')L(x - x')$
 
 * For continuous vector space: 
-$(F * L)(x) = \int_{-\infty}^{\infty} F(x')\L(x - x') \ dx'$
+$(F * L)(x) = \int_{-\infty}^{\infty} F(x')L(x - x') \ dx'$
 
 Here L is just a kernel with which we are convolving the signal imagery F. Looking at the formula, we can simplify the definition of convolution, i.e., it is basically the all-space integration of the multiplication of the signal function with the kernel function (Gaussian kernel, in our case). 
 

@@ -47,6 +47,7 @@ $(F * G'')(t) = \int_{-\infty}^{\infty} F(t') \frac{\partial^{2} G(t - t')}{\par
 
 Here, 
 t --> time bin or index where we are evaluating the convolution result
+
 t' --> Dummy variable/index
 
 The following example plot shows the ingress/egress edge and center estimation using the convolution technique. 
